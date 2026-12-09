@@ -7,6 +7,10 @@ Built with **React, Redux Toolkit, Node.js, Express, MongoDB and Socket.io**.
 [![CI](https://github.com/yahavmor/leadflow/actions/workflows/ci.yml/badge.svg)](https://github.com/yahavmor/leadflow/actions/workflows/ci.yml)
 [![E2E](https://github.com/yahavmor/leadflow/actions/workflows/e2e.yml/badge.svg)](https://github.com/yahavmor/leadflow/actions/workflows/e2e.yml)
 
+**[Live demo](https://leadflow-rsy6.onrender.com)** - one click, no sign-up (free server, the first load can take ~50 seconds).
+
+![LeadFlow walkthrough: a lead arrives from a form, moves through the pipeline and shows up on the dashboard](docs/leadflow-demo.gif)
+
 ![The pipeline board, with a new lead that just arrived from a website form](docs/board.png)
 
 ## Why I built it
